@@ -1,0 +1,24 @@
+# Build outputs & Keil/IDE user files
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+MDK-ARM/DebugConfig/
+MDK-ARM/RTE/
+*.uvguix.*
+*.uvoptx
+*.axf
+*.hex
+*.bin
+*.elf
+*.o
+*.d
+*.crf
+*.dep
+*.lnp
+*.map
+*.lst
+*.scvd
+*.build_log.htm
+*.mxproject
+.vscode/
+.idea/
+*.zip
